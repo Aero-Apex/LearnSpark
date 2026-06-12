@@ -1,0 +1,179 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Ahoj, jsem Sparky!</string>
+    <string name="onboarding_subtitle">Řekni mi, co se chceš naučit. Naučím tě to krok za krokem.</string>
+    <string name="name_hint">Jak ti mám říkat?</string>
+    <string name="cta_continue">Pokračovat</string>
+    <string name="cta_start">Jdeme na to!</string>
+
+    <!-- Home & Nav -->
+    <string name="home_greeting_hi">Ahoj!</string>
+    <string name="home_greeting_named">Ahoj, %1$s!</string>
+    <string name="home_subtitle">Pojďme se dnes naučit něco nového.</string>
+    <string name="home_title">Tvoje učení</string>
+    <string name="home_empty_title">Tady zatím nic není!</string>
+    <string name="home_empty_body">Klepni na „Nové téma“ a řekni mi, co tě mám naučit. Můžeš poslat i fotku stránky nebo schématu.</string>
+    <string name="new_topic">Nové téma</string>
+    <string name="nav_home">Učení</string>
+    <string name="nav_shop">Obchod</string>
+    <string name="nav_tutor">AI Tutor</string>
+    <string name="nav_stats">Úkoly</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Topic -->
+    <string name="topic_title">Nové téma</string>
+    <string name="topic_input_hint">např. Fotosyntéza, francouzská slovesa, stránka na mé fotce…</string>
+    <string name="topic_mascot_hint">Řekni, co tě mám naučit! Můžeš přiložit fotku stránky, schématu nebo poznámek.</string>
+    <string name="attach_image">Přidat fotku</string>
+    <string name="remove_image">Odebrat</string>
+    <string name="generate">Vytvořit lekci</string>
+    <string name="cancel">Zrušit</string>
+    <string name="loading_plan">Sparky připravuje tvou lekci…</string>
+    <string name="error_ai_unconfigured">AI není nakonfigurována. Přidej AI_API_KEY do local.properties.</string>
+
+    <!-- Path -->
+    <string name="path_continue">Pokračovat v učení</string>
+    <string name="path_start_quiz">Spustit kvíz</string>
+    <string name="path_quiz_node">Čas na kvíz!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <!-- Lesson -->
+    <string name="lesson_step_progress">Krok %1$d z %2$d</string>
+    <string name="got_it">Jasné!</string>
+    <string name="explain_diff">Vysvětli jinak</string>
+    <string name="rethinking">Sparky to promýšlí znovu…</string>
+    <string name="example_prefix">Příklad: %1$s</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Kvíz</string>
+    <string name="quiz_loading">Sparky vymýšlí tvůj kvíz…</string>
+    <string name="quiz_check">Zkontrolovat</string>
+    <string name="quiz_continue">Pokračovat</string>
+    <string name="quiz_pick_one">Vyber jednu</string>
+    <string name="quiz_true_false">Pravda nebo nepravda?</string>
+    <string name="quiz_fill_blank">Doplň chybějící slovo</string>
+    <string name="quiz_answer_label">Tvoje odpověď</string>
+    <string name="quiz_correct_answer_was">Správná odpověď: %1$s</string>
+    <string name="correct">Správně!</string>
+    <string name="oops">Jejda!</string>
+
+    <!-- Results -->
+    <string name="results_title">Lekce hotová!</string>
+    <string name="results_score">Skóre</string>
+    <string name="results_mastery">Zvládnutí</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">Projít slabá místa</string>
+    <string name="back_home">Zpět do menu</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="profile_with_sparky">Se Sparkym</string>
+    <string name="streak">Série</string>
+    <string name="xp">XP</string>
+    <string name="coins">Mince</string>
+    <string name="sparkpass">SparkPass</string>
+    <string name="sparkpass_level">Úroveň</string>
+    <string name="customize_sparky">Upravit Sparkyho</string>
+    <string name="refill_hearts">Doplnit životy</string>
+    <string name="open_settings">Nastavení</string>
+    <string name="hearts">Životy</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_ui_language">Jazyk aplikace</string>
+    <string name="settings_ui_language_desc">Změň jazyk tlačítek, popisků a Sparkyho zpráv v aplikaci.</string>
+    <string name="settings_teaching_language">Jazyk výuky</string>
+    <string name="settings_teaching_language_desc">Jazyk, kterým tě Sparky učí a píše kvízy. „Auto“ rozpozná jazyk podle toho, co napíšeš.</string>
+    <string name="settings_teaching_auto">Automaticky</string>
+    <string name="settings_sound">Zvukové efekty</string>
+    <string name="settings_sound_desc">Přehrávej veselé zvuky ve stylu Duolinga: správně, špatně, postup a další.</string>
+    <string name="settings_about">O aplikaci</string>
+    <string name="settings_about_body">LearnSpark mění jakýkoli text nebo fotku na krátkou lekci a kvíz pomocí AI. Zvuky: Mixkit (bezplatná licence).</string>
+
+    <!-- Customization -->
+    <string name="customize_title">Upravit Sparkyho</string>
+    <string name="customize_outfits">Oblečení</string>
+    <string name="customize_accessories">Doplňky</string>
+    <string name="customize_owned">Vlastněno</string>
+    <string name="customize_buy">Koupit za %1$d mincí</string>
+    <string name="customize_equip">Nasadit</string>
+    <string name="customize_equipped">Nasazeno</string>
+    <string name="customize_not_enough_coins">Nedostatek mincí!</string>
+    <string name="customize_category_outfit">Oblečení</string>
+    <string name="customize_category_accessory">Doplněk</string>
+
+    <!-- SparkPass -->
+    <string name="sparkpass_title">SparkPass</string>
+    <string name="sparkpass_season">Sezóna %1$d</string>
+    <string name="sparkpass_progress">Postup: %1$d / 50</string>
+    <string name="sparkpass_rewards">Odměny</string>
+    <string name="sparkpass_claim">Vyzvednout</string>
+    <string name="sparkpass_claimed">Vyzvednuto</string>
+    <string name="sparkpass_locked">Uzamčeno</string>
+    <string name="sparkpass_buy_level">Koupit úroveň za %1$d XP</string>
+    <string name="sparkpass_max_level">Maximální úroveň dosažena!</string>
+    <string name="sparkpass_resets_in">Reset za %1$s</string>
+
+    <!-- Shop Items -->
+    <string name="item_outfit_none">Nic (Výchozí)</string>
+    <string name="item_outfit_hoodie">Mikina Sparky</string>
+    <string name="item_outfit_detective">Kabát Detektiva</string>
+    <string name="item_outfit_headphones">Bunda DJ</string>
+    <string name="item_outfit_hussar">Brnění Husara</string>
+    <string name="item_outfit_super">Oblek Superhrdiny</string>
+    <string name="item_outfit_wizard">Róba Čaroděje</string>
+    <string name="item_acc_none">Nic (Výchozí)</string>
+    <string name="item_acc_glasses">Sluneční brýle</string>
+    <string name="item_acc_party">Párty Čepice</string>
+    <string name="item_acc_headset">Sluchátka Hráče</string>
+    <string name="item_acc_crown">Královská Koruna</string>
+
+    <!-- Shop General -->
+    <string name="shop_open">Otevřít</string>
+    <string name="shop_buy_next_level">Koupit úroveň za %1$d XP</string>
+    <string name="shop_wardrobe">Šatník</string>
+    <string name="shop_coins_bonus">+%1$d Mincí</string>
+
+    <!-- Study Tutor / Practice Screen -->
+    <string name="study_tutor_title">Procvičování se Sparkym</string>
+    <string name="study_tips_title">Tipy a Mnemotechniky</string>
+    <string name="practice_ask_problem">Vyřeš tento příklad:</string>
+    <string name="practice_submit">Odeslat odpověď</string>
+    <string name="study_tips_intro">Tady jsou skvělé paměťové pomůcky a zkratky pro toto téma:</string>
+    <string name="practice_hint_show">Zobrazit nápovědu</string>
+    <string name="practice_hint_hide">Skrýt nápovědu</string>
+    <string name="practice_correct">Správně!</string>
+    <string name="practice_incorrect">Těsně vedle.</string>
+    <string name="practice_answer">Odpověď:</string>
+    <string name="practice_next">Další příklad</string>
+    <string name="tips_mnemonics_header">Mnemotechniky</string>
+    <string name="tips_shortcuts_header">Praktické zkratky</string>
+
+    <!-- Quests & Analytics Screen -->
+    <string name="quests_title">Denní Úkoly a Statistiky</string>
+    <string name="quests_subtitle">Splň denní výzvy a získej bonusové mince a XP!</string>
+    <string name="quest_lesson_title">Mistr Lekcí</string>
+    <string name="quest_lesson_desc">Dokonči dnes 1 krok lekce.</string>
+    <string name="quest_practice_title">Trénink Mozku</string>
+    <string name="quest_practice_desc">Vyřeš 2 příklady z aktivního procvičování.</string>
+    <string name="quest_quiz_title">Kvízové Eso</string>
+    <string name="quest_quiz_desc">Zakonči kvíz s AI na 100% správně.</string>
+    <string name="quest_reward_btn">Vyzvednout +%1$d Mincí</string>
+    <string name="analytics_title">Statistiky Učení</string>
+    <string name="analytics_streak">Série aktivní! Jen tak dál!</string>
+    <string name="analytics_total_xp">Celkem Získaných XP</string>
+    <string name="analytics_total_coins">Dostupné Mince</string>
+    <string name="analytics_mastered_paths">Ovládnutá Témata</string>
+
+    <!-- AI Tutor Chat Screen -->
+    <string name="ai_tutor_header">Zeptat se Sparkyho AI</string>
+    <string name="ai_tutor_subtitle">Tvůj osobní 24/7 AI učitel. Zeptej se na cokoli!</string>
+    <string name="ai_tutor_welcome">Ahoj, jsem Sparky! Chceš zopakovat téma, slyšet přirovnání nebo otestovat paměť?</string>
+    <string name="ai_tutor_input_hint">Napiš Sparkymu…</string>
+    <string name="ai_tutor_send">Odeslat</string>
+    <string name="ai_tutor_btn_analogy">Dej mi přirovnání</string>
+    <string name="ai_tutor_btn_quiz">Vyzkoušej mě z toho</string>
+    <string name="ai_tutor_btn_tip">Tipy pro učení</string>
+</resources>

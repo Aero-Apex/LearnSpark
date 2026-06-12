@@ -1,0 +1,13 @@
+# Rename this file to local.properties and fill in your values.
+# Android Studio will also auto-create local.properties with sdk.dir.
+
+sdk.dir=/path/to/your/Android/sdk
+
+# ---- LearnSpark AI configuration (read by app/build.gradle.kts) ----
+# Used to generate BuildConfig.AI_BASE_URL / AI_API_KEY / AI_MODEL.
+# For a Play Store release, prefer a thin proxy server and set AI_BASE_URL
+# to that proxy so the real key never ships in the APK.
+
+AI_BASE_URL=https://api.openai.com/v1/
+AI_API_KEY=sk-REPLACE_ME
+AI_MODEL=gpt-4o-mini

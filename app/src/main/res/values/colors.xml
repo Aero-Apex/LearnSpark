@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="duo_green">#FF58CC02</color>
+    <color name="duo_green_dark">#FF46A302</color>
+    <color name="duo_blue">#FF1CB0F6</color>
+    <color name="duo_blue_dark">#FF168FC7</color>
+    <color name="duo_red">#FFFF4B4B</color>
+    <color name="duo_red_dark">#FFCC3C3C</color>
+    <color name="duo_gold">#FFFFC800</color>
+    <color name="duo_gold_dark">#FFCC9F00</color>
+    <color name="duo_bg">#FFFFFFFF</color>
+    <color name="duo_bg_dark">#FF131F24</color>
+    <color name="duo_text">#FF3C3C3C</color>
+    <color name="duo_text_dark">#FFF7F7F7</color>
+    <color name="duo_card">#FFFFFFFF</color>
+    <color name="duo_outline">#FFE5E5E5</color>
+</resources>

@@ -1,0 +1,183 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Hi, I\'m Sparky!</string>
+    <string name="onboarding_subtitle">Tell me anything you want to learn. I\'ll teach it, step by step.</string>
+    <string name="name_hint">What should I call you?</string>
+    <string name="cta_continue">Continue</string>
+    <string name="cta_start">Let\'s go!</string>
+
+    <!-- Home & Nav -->
+    <string name="home_greeting_hi">Hi!</string>
+    <string name="home_greeting_named">Hi, %1$s!</string>
+    <string name="home_subtitle">Let\'s spark something new today.</string>
+    <string name="home_title">Your learning</string>
+    <string name="home_empty_title">Nothing here yet!</string>
+    <string name="home_empty_body">Tap “New topic” and tell me what to teach you. You can also send a photo of a page or diagram.</string>
+    <string name="new_topic">New topic</string>
+    <string name="nav_home">Learn</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_tutor">AI Tutor</string>
+    <string name="nav_stats">Quests</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Topic -->
+    <string name="topic_title">New topic</string>
+    <string name="topic_input_hint">e.g. Photosynthesis, French verbs, the page in my photo…</string>
+    <string name="topic_mascot_hint">Tell me what to teach you! You can also attach a photo of a page, diagram, or notes.</string>
+    <string name="attach_image">Attach photo</string>
+    <string name="remove_image">Remove</string>
+    <string name="generate">Generate lesson</string>
+    <string name="cancel">Cancel</string>
+    <string name="loading_plan">Sparky is planning your lesson…</string>
+    <string name="error_ai_unconfigured">AI is not configured. Add AI_API_KEY to local.properties.</string>
+
+    <!-- Path -->
+    <string name="path_continue">Continue learning</string>
+    <string name="path_start_quiz">Start quiz</string>
+    <string name="path_quiz_node">Quiz time!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+    <string name="path_repeated_badge">🔁 Conceptual Review</string>
+
+    <!-- Lesson -->
+    <string name="lesson_step_progress">Step %1$d of %2$d</string>
+    <string name="got_it">Got it!</string>
+    <string name="explain_diff">Explain differently</string>
+    <string name="rethinking">Sparky is rethinking…</string>
+    <string name="example_prefix">Example: %1$s</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Quiz</string>
+    <string name="quiz_loading">Sparky is writing your quiz…</string>
+    <string name="quiz_check">Check</string>
+    <string name="quiz_continue">Continue</string>
+    <string name="quiz_pick_one">Pick one</string>
+    <string name="quiz_true_false">True or false?</string>
+    <string name="quiz_fill_blank">Fill in the blank</string>
+    <string name="quiz_answer_label">Your answer</string>
+    <string name="quiz_correct_answer_was">Correct answer: %1$s</string>
+    <string name="correct">Correct!</string>
+    <string name="oops">Oops!</string>
+
+    <!-- Results -->
+    <string name="results_title">Lesson complete!</string>
+    <string name="results_score">Score</string>
+    <string name="results_mastery">Mastery</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">Review weak spots</string>
+    <string name="back_home">Back to home</string>
+    <string name="results_repeated_note">🔁 Review Mode — You previously completed an identical lesson! No duplicate XP/Coins.</string>
+    <string name="results_new_knowledge_note">⭐ AI Difficulty Tier %1$d — Full Bonus XP &amp; Coins Earned!</string>
+    <string name="results_replay_mode">🔁 Replay Attempt — Replaying previously finished quizzes does not award duplicate XP/Coins.</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="profile_with_sparky">With Sparky</string>
+    <string name="streak">Streak</string>
+    <string name="xp">XP</string>
+    <string name="coins">Coins</string>
+    <string name="sparkpass">SparkPass</string>
+    <string name="sparkpass_level">Level</string>
+    <string name="customize_sparky">Customize Sparky</string>
+    <string name="refill_hearts">Refill hearts</string>
+    <string name="open_settings">Settings</string>
+    <string name="hearts">Hearts</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_ui_language">App language</string>
+    <string name="settings_ui_language_desc">Change the language of buttons, labels and Sparky\'s messages in the app UI.</string>
+    <string name="settings_teaching_language">Teaching language</string>
+    <string name="settings_teaching_language_desc">The language Sparky uses to teach you and write quizzes. “Auto” detects the language of what you type.</string>
+    <string name="settings_teaching_auto">Auto-detect</string>
+    <string name="settings_sound">Sound effects</string>
+    <string name="settings_sound_desc">Play playful Duolingo-style sounds for correct, wrong, level-up and more.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_body">LearnSpark turns anything you type or photograph into a bite-sized lesson and quiz, powered by AI. Sounds courtesy of Mixkit (free license).</string>
+
+    <!-- Customization -->
+    <string name="customize_title">Customize Sparky</string>
+    <string name="customize_outfits">Outfit</string>
+    <string name="customize_accessories">Accessories</string>
+    <string name="customize_owned">Owned</string>
+    <string name="customize_buy">Buy for %1$d coins</string>
+    <string name="customize_equip">Equip</string>
+    <string name="customize_equipped">Equipped</string>
+    <string name="customize_not_enough_coins">Not enough coins!</string>
+    <string name="customize_category_outfit">Outfit</string>
+    <string name="customize_category_accessory">Accessory</string>
+
+    <!-- SparkPass -->
+    <string name="sparkpass_title">SparkPass</string>
+    <string name="sparkpass_season">Season %1$d</string>
+    <string name="sparkpass_progress">Progress: %1$d / 50</string>
+    <string name="sparkpass_rewards">Rewards</string>
+    <string name="sparkpass_claim">Claim</string>
+    <string name="sparkpass_claimed">Claimed</string>
+    <string name="sparkpass_locked">Locked</string>
+    <string name="sparkpass_buy_level">Buy Level for %1$d XP</string>
+    <string name="sparkpass_max_level">Max level reached!</string>
+    <string name="sparkpass_resets_in">Reset in %1$s</string>
+
+    <!-- Shop Items -->
+    <string name="item_outfit_none">None (Default)</string>
+    <string name="item_outfit_hoodie">Sparky Hoodie</string>
+    <string name="item_outfit_detective">Detective Coat</string>
+    <string name="item_outfit_headphones">DJ Track Jacket</string>
+    <string name="item_outfit_hussar">Winged Hussar Armor</string>
+    <string name="item_outfit_super">Superhero Suit</string>
+    <string name="item_outfit_wizard">Royal Wizard Robe</string>
+    <string name="item_acc_none">None (Default)</string>
+    <string name="item_acc_glasses">Cool Shades</string>
+    <string name="item_acc_party">Party Hat</string>
+    <string name="item_acc_headset">Gamer Headset</string>
+    <string name="item_acc_crown">Royal Crown</string>
+
+    <!-- Shop General -->
+    <string name="shop_open">Open</string>
+    <string name="shop_buy_next_level">Buy Next Level for %1$d XP</string>
+    <string name="shop_wardrobe">Wardrobe</string>
+    <string name="shop_coins_bonus">+%1$d Coins</string>
+
+    <!-- Study Tutor / Practice Screen -->
+    <string name="study_tutor_title">Practice with Sparky</string>
+    <string name="study_tips_title">Study Tips &amp; Mnemonics</string>
+    <string name="practice_ask_problem">Solve this practice problem:</string>
+    <string name="practice_submit">Submit Answer</string>
+    <string name="study_tips_intro">Here are super helpful study shortcuts and memory devices for this topic:</string>
+    <string name="practice_hint_show">Show Hint</string>
+    <string name="practice_hint_hide">Hide Hint</string>
+    <string name="practice_correct">Correct!</string>
+    <string name="practice_incorrect">Not quite.</string>
+    <string name="practice_answer">Answer:</string>
+    <string name="practice_next">Next Problem</string>
+    <string name="tips_mnemonics_header">Memory Tricks (Mnemonics)</string>
+    <string name="tips_shortcuts_header">Real-World Study Shortcuts</string>
+
+    <!-- Quests & Analytics Screen -->
+    <string name="quests_title">Daily Quests &amp; Stats</string>
+    <string name="quests_subtitle">Complete daily challenges to earn bonus coins and XP!</string>
+    <string name="quest_lesson_title">Lesson Master</string>
+    <string name="quest_lesson_desc">Complete 1 lesson step today.</string>
+    <string name="quest_practice_title">Brain Gym</string>
+    <string name="quest_practice_desc">Solve 2 active practice problems.</string>
+    <string name="quest_quiz_title">Quiz Ace</string>
+    <string name="quest_quiz_desc">Finish an AI quiz completely correct.</string>
+    <string name="quest_reward_btn">Claim +%1$d Coins</string>
+    <string name="analytics_title">Study Analytics</string>
+    <string name="analytics_streak">Streak Active! Keep going!</string>
+    <string name="analytics_total_xp">Total XP Balance</string>
+    <string name="analytics_total_coins">Total Coins Available</string>
+    <string name="analytics_mastered_paths">Mastered Topics</string>
+
+    <!-- AI Tutor Chat Screen -->
+    <string name="ai_tutor_header">Ask Sparky AI</string>
+    <string name="ai_tutor_subtitle">Your personal 24/7 AI tutor. Ask me anything!</string>
+    <string name="ai_tutor_welcome">Hi, I am Sparky! Want to review a topic, get an analogy, or test your memory?</string>
+    <string name="ai_tutor_input_hint">Ask Sparky anything...</string>
+    <string name="ai_tutor_send">Send</string>
+    <string name="ai_tutor_btn_analogy">Give me an analogy</string>
+    <string name="ai_tutor_btn_quiz">Quiz me on this</string>
+    <string name="ai_tutor_btn_tip">Study tips</string>
+</resources>

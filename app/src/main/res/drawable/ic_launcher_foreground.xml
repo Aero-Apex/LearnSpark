@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sparky the fox - simple stylized vector mark -->
+    <group android:translateX="22" android:translateY="22">
+        <!-- Head -->
+        <path android:fillColor="#FFFF7043"
+            android:pathData="M32,4 C46,4 60,18 60,36 C60,52 46,60 32,60 C18,60 4,52 4,36 C4,18 18,4 32,4 Z"/>
+        <!-- Left ear -->
+        <path android:fillColor="#FFFF7043"
+            android:pathData="M10,8 L18,2 L22,18 Z"/>
+        <!-- Right ear -->
+        <path android:fillColor="#FFFF7043"
+            android:pathData="M54,8 L46,2 L42,18 Z"/>
+        <!-- Face mask -->
+        <path android:fillColor="#FFFFF5E1"
+            android:pathData="M32,22 C42,22 50,30 50,40 C50,50 42,54 32,54 C22,54 14,50 14,40 C14,30 22,22 32,22 Z"/>
+        <!-- Eyes -->
+        <path android:fillColor="#FF222222"
+            android:pathData="M24,34 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+        <path android:fillColor="#FF222222"
+            android:pathData="M40,34 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0"/>
+        <!-- Nose -->
+        <path android:fillColor="#FF222222"
+            android:pathData="M32,42 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+        <!-- Smile -->
+        <path android:fillColor="#FF222222"
+            android:pathData="M28,46 C30,49 34,49 36,46 L34,46 C33,47 31,47 30,46 Z"/>
+    </group>
+</vector>

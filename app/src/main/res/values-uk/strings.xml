@@ -1,0 +1,179 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Привіт, я Sparky!</string>
+    <string name="onboarding_subtitle">Скажи, що хочеш вивчити. Я навчу тебе крок за кроком.</string>
+    <string name="name_hint">Як мені тебе називати?</string>
+    <string name="cta_continue">Далі</string>
+    <string name="cta_start">Поїхали!</string>
+
+    <!-- Home & Nav -->
+    <string name="home_greeting_hi">Привіт!</string>
+    <string name="home_greeting_named">Привіт, %1$s!</string>
+    <string name="home_subtitle">Запалімо щось нове сьогодні.</string>
+    <string name="home_title">Твоє навчання</string>
+    <string name="home_empty_title">Тут поки порожньо!</string>
+    <string name="home_empty_body">Натисни «Нова тема» і скажи, що тебе навчити. Можна також надіслати фото сторінки чи схеми.</string>
+    <string name="new_topic">Нова тема</string>
+    <string name="nav_home">Навчання</string>
+    <string name="nav_shop">Магазин</string>
+    <string name="nav_tutor">AI Tutor</string>
+    <string name="nav_stats">Завдання</string>
+    <string name="nav_profile">Профіль</string>
+
+    <!-- Topic -->
+    <string name="topic_title">Нова тема</string>
+    <string name="topic_input_hint">напр.: Фотосинтез, дієслова французької, сторінка з мого фото…</string>
+    <string name="topic_mascot_hint">Скажи, чого тебе навчити! Можеш прикріпити фото сторінки, схеми або нотаток.</string>
+    <string name="attach_image">Прикріпити фото</string>
+    <string name="remove_image">Видалити</string>
+    <string name="generate">Створити урок</string>
+    <string name="cancel">Скасувати</string>
+    <string name="loading_plan">Sparky готує твій урок…</string>
+    <string name="error_ai_unconfigured">ШІ не налаштовано. Додай AI_API_KEY у local.properties.</string>
+
+    <!-- Path -->
+    <string name="path_continue">Продовжити навчання</string>
+    <string name="path_start_quiz">Розпочати тест</string>
+    <string name="path_quiz_node">Час тесту!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <!-- Lesson -->
+    <string name="lesson_step_progress">Крок %1$d з %2$d</string>
+    <string name="got_it">Зрозуміло!</string>
+    <string name="explain_diff">Поясни інакше</string>
+    <string name="rethinking">Sparky переосмислює…</string>
+    <string name="example_prefix">Приклад: %1$s</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Тест</string>
+    <string name="quiz_loading">Sparky складає тест…</string>
+    <string name="quiz_check">Перевірити</string>
+    <string name="quiz_continue">Далі</string>
+    <string name="quiz_pick_one">Обери варіант</string>
+    <string name="quiz_true_false">Правда чи неправда?</string>
+    <string name="quiz_fill_blank">Заповни пропуск</string>
+    <string name="quiz_answer_label">Твоя відповідь</string>
+    <string name="quiz_correct_answer_was">Правильна відповідь: %1$s</string>
+    <string name="correct">Правильно!</string>
+    <string name="oops">Ой!</string>
+
+    <!-- Results -->
+    <string name="results_title">Урок завершено!</string>
+    <string name="results_score">Результат</string>
+    <string name="results_mastery">Засвоєння</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">Переглянути слабкі місця</string>
+    <string name="back_home">На головну</string>
+
+    <!-- Profile -->
+    <string name="profile">Профіль</string>
+    <string name="profile_with_sparky">Зі Sparky</string>
+    <string name="streak">Серія</string>
+    <string name="xp">XP</string>
+    <string name="coins">Монети</string>
+    <string name="sparkpass">SparkPass</string>
+    <string name="sparkpass_level">Рівень</string>
+    <string name="customize_sparky">Налаштувати Sparky</string>
+    <string name="refill_hearts">Відновити життя</string>
+    <string name="open_settings">Налаштування</string>
+    <string name="hearts">Життя</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_ui_language">Мова застосунку</string>
+    <string name="settings_ui_language_desc">Змінити мову кнопок, написів і повідомлень Sparky в інтерфейсі.</string>
+    <string name="settings_teaching_language">Мова навчання</string>
+    <string name="settings_teaching_language_desc">Мова, якою Sparky навчатиме та складатиме тести. «Авто» визначає мову з того, що ти пишеш.</string>
+    <string name="settings_teaching_auto">Автовизначення</string>
+    <string name="settings_sound">Звукові ефекти</string>
+    <string name="settings_sound_desc">Грай веселі звуки в стилі Duolingo: правильна, помилка, рівень тощо.</string>
+    <string name="settings_about">Про застосунок</string>
+    <string name="settings_about_body">LearnSpark перетворює будь-який твій текст чи фото на короткий урок і тест на основі ШІ. Звуки — Mixkit (безкоштовна ліцензія).</string>
+
+    <!-- Customization -->
+    <string name="customize_title">Налаштувати Sparky</string>
+    <string name="customize_outfits">Одяг</string>
+    <string name="customize_accessories">Аксесуари</string>
+    <string name="customize_owned">В наявності</string>
+    <string name="customize_buy">Купити за %1$d монет</string>
+    <string name="customize_equip">Одягнути</string>
+    <string name="customize_equipped">Вдягнено</string>
+    <string name="customize_not_enough_coins">Мало монет!</string>
+    <string name="customize_category_outfit">Одяг</string>
+    <string name="customize_category_accessory">Аксесуар</string>
+
+    <!-- SparkPass -->
+    <string name="sparkpass_title">SparkPass</string>
+    <string name="sparkpass_season">Сезон %1$d</string>
+    <string name="sparkpass_progress">Прогрес: %1$d / 50</string>
+    <string name="sparkpass_rewards">Нагороди</string>
+    <string name="sparkpass_claim">Отримати</string>
+    <string name="sparkpass_claimed">Отримано</string>
+    <string name="sparkpass_locked">Заблоковано</string>
+    <string name="sparkpass_buy_level">Купити рівень за %1$d XP</string>
+    <string name="sparkpass_max_level">Максимальний рівень!</string>
+    <string name="sparkpass_resets_in">Скидання через %1$s</string>
+
+    <!-- Shop Items -->
+    <string name="item_outfit_none">Нічого (За замовчуванням)</string>
+    <string name="item_outfit_hoodie">Худі Sparky</string>
+    <string name="item_outfit_detective">Плащ Детектива</string>
+    <string name="item_outfit_headphones">Куртка DJ</string>
+    <string name="item_outfit_hussar">Доспіх Гусара</string>
+    <string name="item_outfit_super">Костюм Супергероя</string>
+    <string name="item_outfit_wizard">Мантія Чарівника</string>
+    <string name="item_acc_none">Нічого (За замовчуванням)</string>
+    <string name="item_acc_glasses">Окуляри</string>
+    <string name="item_acc_party">Святковий Ковпак</string>
+    <string name="item_acc_headset">Навушники Геймера</string>
+    <string name="item_acc_crown">Королівська Корона</string>
+
+    <!-- Shop General -->
+    <string name="shop_open">Відкрити</string>
+    <string name="shop_buy_next_level">Купити рівень за %1$d XP</string>
+    <string name="shop_wardrobe">Гардероб</string>
+    <string name="shop_coins_bonus">+%1$d Монет</string>
+
+    <!-- Study Tutor / Practice Screen -->
+    <string name="study_tutor_title">Практика зі Sparky</string>
+    <string name="study_tips_title">Поради та Мнемоніки</string>
+    <string name="practice_ask_problem">Розв\'яжи це завдання:</string>
+    <string name="practice_submit">Надіслати відповідь</string>
+    <string name="study_tips_intro">Ось чудові техніки запам\'ятовування для цієї теми:</string>
+    <string name="practice_hint_show">Показати підказку</string>
+    <string name="practice_hint_hide">Приховати підказку</string>
+    <string name="practice_correct">Правильно!</string>
+    <string name="practice_incorrect">Майже.</string>
+    <string name="practice_answer">Відповідь:</string>
+    <string name="practice_next">Наступне завдання</string>
+    <string name="tips_mnemonics_header">Мнемотехніки</string>
+    <string name="tips_shortcuts_header">Практичні поради</string>
+
+    <!-- Quests & Analytics Screen -->
+    <string name="quests_title">Завдання Дня та Статистика</string>
+    <string name="quests_subtitle">Виконуй щоденні виклики та отримуй бонусні монети й XP!</string>
+    <string name="quest_lesson_title">Майстер Уроків</string>
+    <string name="quest_lesson_desc">Виконай 1 крок уроку сьогодні.</string>
+    <string name="quest_practice_title">Тренажер Мозку</string>
+    <string name="quest_practice_desc">Розв\'яжи 2 завдання з активної практики.</string>
+    <string name="quest_quiz_title">Ас Тестів</string>
+    <string name="quest_quiz_desc">Заверши тест зі ШІ на 100% правильно.</string>
+    <string name="quest_reward_btn">Отримати +%1$d Монет</string>
+    <string name="analytics_title">Аналітика Навчання</string>
+    <string name="analytics_streak">Серія активна! Так тримати!</string>
+    <string name="analytics_total_xp">Усього Здобуто XP</string>
+    <string name="analytics_total_coins">Доступні Монети</string>
+    <string name="analytics_mastered_paths">Опановані Теми</string>
+
+    <!-- AI Tutor Chat Screen -->
+    <string name="ai_tutor_header">Запитати Sparky ШІ</string>
+    <string name="ai_tutor_subtitle">Твій персональний репетитор 24/7. Запитуй про що завгодно!</string>
+    <string name="ai_tutor_welcome">Привіт, я Sparky! Хочеш повторити тему, почути аналогію чи перевірити пам\'ять?</string>
+    <string name="ai_tutor_input_hint">Напиши Sparky...</string>
+    <string name="ai_tutor_send">Надіслати</string>
+    <string name="ai_tutor_btn_analogy">Наведи аналогію</string>
+    <string name="ai_tutor_btn_quiz">Склади тест із цього</string>
+    <string name="ai_tutor_btn_tip">Поради для навчання</string>
+</resources>

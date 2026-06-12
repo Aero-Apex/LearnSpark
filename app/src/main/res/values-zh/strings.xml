@@ -1,0 +1,179 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">嗨，我是 Sparky！</string>
+    <string name="onboarding_subtitle">告诉我你想学什么，我会一步一步教你。</string>
+    <string name="name_hint">我该怎么称呼你？</string>
+    <string name="cta_continue">继续</string>
+    <string name="cta_start">出发吧！</string>
+
+    <!-- Home & Nav -->
+    <string name="home_greeting_hi">嗨！</string>
+    <string name="home_greeting_named">嗨，%1$s！</string>
+    <string name="home_subtitle">今天来点燃新的灵感吧。</string>
+    <string name="home_title">我的学习</string>
+    <string name="home_empty_title">这里还没有内容！</string>
+    <string name="home_empty_body">点击「新主题」告诉我你想学什么。你也可以发一张书页或图示的照片。</string>
+    <string name="new_topic">新主题</string>
+    <string name="nav_home">学习</string>
+    <string name="nav_shop">商店</string>
+    <string name="nav_tutor">AI 导师</string>
+    <string name="nav_stats">每日任务</string>
+    <string name="nav_profile">我的</string>
+
+    <!-- Topic -->
+    <string name="topic_title">新主题</string>
+    <string name="topic_input_hint">例如：光合作用、法语动词、照片中的那一页…</string>
+    <string name="topic_mascot_hint">告诉我你想学什么！你也可以附上书页、图示或笔记的照片。</string>
+    <string name="attach_image">附加照片</string>
+    <string name="remove_image">移除</string>
+    <string name="generate">生成课程</string>
+    <string name="cancel">取消</string>
+    <string name="loading_plan">Sparky 正在为你规划课程…</string>
+    <string name="error_ai_unconfigured">AI 尚未配置。请在 local.properties 添加 AI_API_KEY。</string>
+
+    <!-- Path -->
+    <string name="path_continue">继续学习</string>
+    <string name="path_start_quiz">开始测验</string>
+    <string name="path_quiz_node">测验时间！</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <!-- Lesson -->
+    <string name="lesson_step_progress">第 %1$d / %2$d 步</string>
+    <string name="got_it">明白了！</string>
+    <string name="explain_diff">换种方式解释</string>
+    <string name="rethinking">Sparky 正在重新思考…</string>
+    <string name="example_prefix">示例：%1$s</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">测验</string>
+    <string name="quiz_loading">Sparky 正在为你出题…</string>
+    <string name="quiz_check">检查</string>
+    <string name="quiz_continue">继续</string>
+    <string name="quiz_pick_one">选一个</string>
+    <string name="quiz_true_false">对或错？</string>
+    <string name="quiz_fill_blank">填空</string>
+    <string name="quiz_answer_label">你的答案</string>
+    <string name="quiz_correct_answer_was">正确答案：%1$s</string>
+    <string name="correct">正确！</string>
+    <string name="oops">哎呀！</string>
+
+    <!-- Results -->
+    <string name="results_title">课程完成！</string>
+    <string name="results_score">得分</string>
+    <string name="results_mastery">掌握度</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">复习薄弱点</string>
+    <string name="back_home">回到菜单</string>
+
+    <!-- Profile -->
+    <string name="profile">个人中心</string>
+    <string name="profile_with_sparky">与 Sparky 一起</string>
+    <string name="streak">连续学习</string>
+    <string name="xp">经验</string>
+    <string name="coins">金币</string>
+    <string name="sparkpass">SparkPass 宝典</string>
+    <string name="sparkpass_level">等级</string>
+    <string name="customize_sparky">自定义 Sparky</string>
+    <string name="refill_hearts">补充爱心</string>
+    <string name="open_settings">设置</string>
+    <string name="hearts">爱心</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_ui_language">应用语言</string>
+    <string name="settings_ui_language_desc">更改应用界面中按钮、标签和 Sparky 消息的语言。</string>
+    <string name="settings_teaching_language">教学语言</string>
+    <string name="settings_teaching_language_desc">Sparky 用来教学和出题的语言。「自动」会根据你输入的内容自动识别。</string>
+    <string name="settings_teaching_auto">自动识别</string>
+    <string name="settings_sound">音效</string>
+    <string name="settings_sound_desc">播放类似多邻国的有趣音效：正确、错误、升级等。</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_body">LearnSpark 由 AI 驱动，将你输入或拍摄的任何内容变成一节小课和测验。音效来自 Mixkit（免费许可）。</string>
+
+    <!-- Customization -->
+    <string name="customize_title">自定义 Sparky</string>
+    <string name="customize_outfits">套装</string>
+    <string name="customize_accessories">配饰</string>
+    <string name="customize_owned">已拥有</string>
+    <string name="customize_buy">用 %1$d 金币购买</string>
+    <string name="customize_equip">穿戴</string>
+    <string name="customize_equipped">已穿戴</string>
+    <string name="customize_not_enough_coins">金币不足！</string>
+    <string name="customize_category_outfit">套装</string>
+    <string name="customize_category_accessory">配饰</string>
+
+    <!-- SparkPass -->
+    <string name="sparkpass_title">SparkPass 宝典</string>
+    <string name="sparkpass_season">第 %1$d 赛季</string>
+    <string name="sparkpass_progress">进度：%1$d / 50</string>
+    <string name="sparkpass_rewards">奖励列表</string>
+    <string name="sparkpass_claim">领取</string>
+    <string name="sparkpass_claimed">已领取</string>
+    <string name="sparkpass_locked">未解锁</string>
+    <string name="sparkpass_buy_level">花费 %1$d XP 升级</string>
+    <string name="sparkpass_max_level">已达到满级！</string>
+    <string name="sparkpass_resets_in">%1$s 后重置</string>
+
+    <!-- Shop Items -->
+    <string name="item_outfit_none">无（默认）</string>
+    <string name="item_outfit_hoodie">Sparky 卫衣</string>
+    <string name="item_outfit_detective">大侦探风衣</string>
+    <string name="item_outfit_headphones">DJ 炫酷夹克</string>
+    <string name="item_outfit_hussar">飞翼骠骑兵铠甲</string>
+    <string name="item_outfit_super">超级英雄战衣</string>
+    <string name="item_outfit_wizard">皇家大魔法师袍</string>
+    <string name="item_acc_none">无（默认）</string>
+    <string name="item_acc_glasses">黑酷墨镜</string>
+    <string name="item_acc_party">派对礼帽</string>
+    <string name="item_acc_headset">专业电竞耳机</string>
+    <string name="item_acc_crown">璀璨皇冠</string>
+
+    <!-- Shop General -->
+    <string name="shop_open">打开</string>
+    <string name="shop_buy_next_level">花费 %1$d XP 升级</string>
+    <string name="shop_wardrobe">试衣间</string>
+    <string name="shop_coins_bonus">+%1$d 金币</string>
+
+    <!-- Study Tutor / Practice Screen -->
+    <string name="study_tutor_title">与 Sparky 互动练习</string>
+    <string name="study_tips_title">记忆锦囊与妙招</string>
+    <string name="practice_ask_problem">来试着解决这道练习题：</string>
+    <string name="practice_submit">提交答案</string>
+    <string name="study_tips_intro">以下是为你定制的超级记忆妙招与学习捷径：</string>
+    <string name="practice_hint_show">显示提示</string>
+    <string name="practice_hint_hide">隐藏提示</string>
+    <string name="practice_correct">回答完全正确！</string>
+    <string name="practice_incorrect">差一点点哦。</string>
+    <string name="practice_answer">参考答案：</string>
+    <string name="practice_next">下一题</string>
+    <string name="tips_mnemonics_header">巧妙记忆法</string>
+    <string name="tips_shortcuts_header">实战学习捷径</string>
+
+    <!-- Quests & Analytics Screen -->
+    <string name="quests_title">每日任务与数据看板</string>
+    <string name="quests_subtitle">完成每日挑战，赢取丰厚金币和 XP 奖励！</string>
+    <string name="quest_lesson_title">课程达人</string>
+    <string name="quest_lesson_desc">今天完成 1 个小节的学习。</string>
+    <string name="quest_practice_title">大脑健身房</string>
+    <string name="quest_practice_desc">完成 2 道 AI 互动练习题。</string>
+    <string name="quest_quiz_title">测验王</string>
+    <string name="quest_quiz_desc">以 100% 满分通过一次 AI 随堂测验。</string>
+    <string name="quest_reward_btn">领取 +%1$d 金币</string>
+    <string name="analytics_title">学习深度统计看板</string>
+    <string name="analytics_streak">连续打卡生效中！继续保持！</string>
+    <string name="analytics_total_xp">累计 XP 总额</string>
+    <string name="analytics_total_coins">金币小金库</string>
+    <string name="analytics_mastered_paths">已精通的知识主题</string>
+
+    <!-- AI Tutor Chat Screen -->
+    <string name="ai_tutor_header">向 Sparky 提问</string>
+    <string name="ai_tutor_subtitle">你的 24 小时贴身 AI 学霸同桌。任何问题都可以问我！</string>
+    <string name="ai_tutor_welcome">你好，我是 Sparky！想复习某个知识点、听个生动的比喻，还是来一场快问快答？</string>
+    <string name="ai_tutor_input_hint">输入你想问的任何内容...</string>
+    <string name="ai_tutor_send">发送</string>
+    <string name="ai_tutor_btn_analogy">给我打个生动的比方</string>
+    <string name="ai_tutor_btn_quiz">针对这个给我出几道题</string>
+    <string name="ai_tutor_btn_tip">学习记忆锦囊</string>
+</resources>
