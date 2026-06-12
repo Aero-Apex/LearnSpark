@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <string name="onboarding_title">嗨，我是 Sparky！</string>
+    <string name="onboarding_subtitle">告诉我你想学什么，我会一步一步教你。</string>
+    <string name="name_hint">我该怎么称呼你？</string>
+    <string name="cta_continue">继续</string>
+    <string name="cta_start">出发吧！</string>
+
+    <string name="home_greeting_hi">嗨！</string>
+    <string name="home_greeting_named">嗨，%1$s！</string>
+    <string name="home_subtitle">今天来点燃新的灵感吧。</string>
+    <string name="home_title">我的学习</string>
+    <string name="home_empty_title">这里还没有内容！</string>
+    <string name="home_empty_body">点击「新主题」告诉我你想学什么。你也可以发一张书页或图示的照片。</string>
+    <string name="new_topic">新主题</string>
+
+    <string name="topic_title">新主题</string>
+    <string name="topic_input_hint">例如：光合作用、法语动词、照片中的那一页…</string>
+    <string name="topic_mascot_hint">告诉我你想学什么！你也可以附上书页、图示或笔记的照片。</string>
+    <string name="attach_image">附加照片</string>
+    <string name="remove_image">移除</string>
+    <string name="generate">生成课程</string>
+    <string name="cancel">取消</string>
+    <string name="loading_plan">Sparky 正在为你规划课程…</string>
+    <string name="error_ai_unconfigured">AI 尚未配置。请在 local.properties 添加 AI_API_KEY。</string>
+
+    <string name="path_continue">继续学习</string>
+    <string name="path_start_quiz">开始测验</string>
+    <string name="path_quiz_node">测验时间！</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <string name="lesson_step_progress">第 %1$d / %2$d 步</string>
+    <string name="got_it">明白了！</string>
+    <string name="explain_diff">换种方式解释</string>
+    <string name="rethinking">Sparky 正在重新思考…</string>
+    <string name="example_prefix">示例：%1$s</string>
+
+    <string name="quiz_title">测验</string>
+    <string name="quiz_loading">Sparky 正在为你出题…</string>
+    <string name="quiz_check">检查</string>
+    <string name="quiz_continue">继续</string>
+    <string name="quiz_pick_one">选一个</string>
+    <string name="quiz_true_false">对或错？</string>
+    <string name="quiz_fill_blank">填空</string>
+    <string name="quiz_answer_label">你的答案</string>
+    <string name="quiz_correct_answer_was">正确答案：%1$s</string>
+    <string name="correct">正确！</string>
+    <string name="oops">哎呀！</string>
+
+    <string name="results_title">课程完成！</string>
+    <string name="results_score">得分</string>
+    <string name="results_mastery">掌握度</string>
+    <string name="results_xp">经验</string>
+    <string name="review_mistakes">复习薄弱点</string>
+    <string name="back_home">回到主页</string>
+
+    <string name="profile">个人资料</string>
+    <string name="profile_with_sparky">与 Sparky 一起</string>
+    <string name="streak">连续天数</string>
+    <string name="xp">经验</string>
+    <string name="hearts">爱心</string>
+    <string name="refill_hearts">补满爱心（免费）</string>
+    <string name="open_settings">设置</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_ui_language">应用语言</string>
+    <string name="settings_ui_language_desc">更改应用界面中按钮、标签和 Sparky 消息的语言。</string>
+    <string name="settings_teaching_language">教学语言</string>
+    <string name="settings_teaching_language_desc">Sparky 用来教学和出题的语言。「自动」会根据你输入的内容自动识别。</string>
+    <string name="settings_teaching_auto">自动识别</string>
+    <string name="settings_sound">音效</string>
+    <string name="settings_sound_desc">播放类似多邻国的有趣音效：正确、错误、升级等。</string>
+    <string name="settings_about">关于</string>
+    <string name="settings_about_body">LearnSpark 由 AI 驱动，将你输入或拍摄的任何内容变成一节小课和测验。音效来自 Mixkit（免费许可）。</string>
+</resources>

@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <string name="onboarding_title">Привіт, я Sparky!</string>
+    <string name="onboarding_subtitle">Скажи, що хочеш вивчити. Я навчу тебе крок за кроком.</string>
+    <string name="name_hint">Як мені тебе називати?</string>
+    <string name="cta_continue">Далі</string>
+    <string name="cta_start">Поїхали!</string>
+
+    <string name="home_greeting_hi">Привіт!</string>
+    <string name="home_greeting_named">Привіт, %1$s!</string>
+    <string name="home_subtitle">Запалімо щось нове сьогодні.</string>
+    <string name="home_title">Твоє навчання</string>
+    <string name="home_empty_title">Тут поки порожньо!</string>
+    <string name="home_empty_body">Натисни «Нова тема» і скажи, що тебе навчити. Можна також надіслати фото сторінки чи схеми.</string>
+    <string name="new_topic">Нова тема</string>
+
+    <string name="topic_title">Нова тема</string>
+    <string name="topic_input_hint">напр.: Фотосинтез, дієслова французької, сторінка з мого фото…</string>
+    <string name="topic_mascot_hint">Скажи, чого тебе навчити! Можеш прикріпити фото сторінки, схеми або нотаток.</string>
+    <string name="attach_image">Прикріпити фото</string>
+    <string name="remove_image">Видалити</string>
+    <string name="generate">Створити урок</string>
+    <string name="cancel">Скасувати</string>
+    <string name="loading_plan">Sparky готує твій урок…</string>
+    <string name="error_ai_unconfigured">ШІ не налаштовано. Додай AI_API_KEY у local.properties.</string>
+
+    <string name="path_continue">Продовжити навчання</string>
+    <string name="path_start_quiz">Розпочати тест</string>
+    <string name="path_quiz_node">Час тесту!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <string name="lesson_step_progress">Крок %1$d з %2$d</string>
+    <string name="got_it">Зрозуміло!</string>
+    <string name="explain_diff">Поясни інакше</string>
+    <string name="rethinking">Sparky переосмислює…</string>
+    <string name="example_prefix">Приклад: %1$s</string>
+
+    <string name="quiz_title">Тест</string>
+    <string name="quiz_loading">Sparky складає тест…</string>
+    <string name="quiz_check">Перевірити</string>
+    <string name="quiz_continue">Далі</string>
+    <string name="quiz_pick_one">Обери варіант</string>
+    <string name="quiz_true_false">Правда чи неправда?</string>
+    <string name="quiz_fill_blank">Заповни пропуск</string>
+    <string name="quiz_answer_label">Твоя відповідь</string>
+    <string name="quiz_correct_answer_was">Правильна відповідь: %1$s</string>
+    <string name="correct">Правильно!</string>
+    <string name="oops">Ой!</string>
+
+    <string name="results_title">Урок завершено!</string>
+    <string name="results_score">Результат</string>
+    <string name="results_mastery">Засвоєння</string>
+    <string name="results_xp">Досвід</string>
+    <string name="review_mistakes">Переглянути слабкі місця</string>
+    <string name="back_home">На головну</string>
+
+    <string name="profile">Профіль</string>
+    <string name="profile_with_sparky">Зі Sparky</string>
+    <string name="streak">Серія</string>
+    <string name="xp">XP</string>
+    <string name="hearts">Сердечка</string>
+    <string name="refill_hearts">Поповнити сердечка (безкоштовно)</string>
+    <string name="open_settings">Налаштування</string>
+
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_ui_language">Мова застосунку</string>
+    <string name="settings_ui_language_desc">Змінити мову кнопок, написів і повідомлень Sparky в інтерфейсі.</string>
+    <string name="settings_teaching_language">Мова навчання</string>
+    <string name="settings_teaching_language_desc">Мова, якою Sparky навчатиме та складатиме тести. «Авто» визначає мову з того, що ти пишеш.</string>
+    <string name="settings_teaching_auto">Автовизначення</string>
+    <string name="settings_sound">Звукові ефекти</string>
+    <string name="settings_sound_desc">Грай веселі звуки в стилі Duolingo: правильна, помилка, рівень тощо.</string>
+    <string name="settings_about">Про застосунок</string>
+    <string name="settings_about_body">LearnSpark перетворює будь-який твій текст чи фото на короткий урок і тест на основі ШІ. Звуки — Mixkit (безкоштовна ліцензія).</string>
+</resources>

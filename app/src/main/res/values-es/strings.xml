@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <string name="onboarding_title">¡Hola, soy Sparky!</string>
+    <string name="onboarding_subtitle">Dime lo que quieras aprender. Te lo enseñaré paso a paso.</string>
+    <string name="name_hint">¿Cómo te llamo?</string>
+    <string name="cta_continue">Continuar</string>
+    <string name="cta_start">¡Vamos!</string>
+
+    <string name="home_greeting_hi">¡Hola!</string>
+    <string name="home_greeting_named">¡Hola, %1$s!</string>
+    <string name="home_subtitle">Encendamos algo nuevo hoy.</string>
+    <string name="home_title">Tu aprendizaje</string>
+    <string name="home_empty_title">¡Aquí no hay nada todavía!</string>
+    <string name="home_empty_body">Toca «Nuevo tema» y dime qué enseñarte. También puedes enviar una foto de una página o un diagrama.</string>
+    <string name="new_topic">Nuevo tema</string>
+
+    <string name="topic_title">Nuevo tema</string>
+    <string name="topic_input_hint">p. ej., Fotosíntesis, verbos en francés, la página de mi foto…</string>
+    <string name="topic_mascot_hint">¡Dime qué te enseño! Puedes adjuntar una foto de una página, diagrama o apuntes.</string>
+    <string name="attach_image">Adjuntar foto</string>
+    <string name="remove_image">Quitar</string>
+    <string name="generate">Generar lección</string>
+    <string name="cancel">Cancelar</string>
+    <string name="loading_plan">Sparky está planeando tu lección…</string>
+    <string name="error_ai_unconfigured">La IA no está configurada. Añade AI_API_KEY en local.properties.</string>
+
+    <string name="path_continue">Seguir aprendiendo</string>
+    <string name="path_start_quiz">Empezar examen</string>
+    <string name="path_quiz_node">¡Hora del examen!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <string name="lesson_step_progress">Paso %1$d de %2$d</string>
+    <string name="got_it">¡Lo tengo!</string>
+    <string name="explain_diff">Explícalo de otra forma</string>
+    <string name="rethinking">Sparky está repensando…</string>
+    <string name="example_prefix">Ejemplo: %1$s</string>
+
+    <string name="quiz_title">Examen</string>
+    <string name="quiz_loading">Sparky está escribiendo tu examen…</string>
+    <string name="quiz_check">Comprobar</string>
+    <string name="quiz_continue">Continuar</string>
+    <string name="quiz_pick_one">Elige una</string>
+    <string name="quiz_true_false">¿Verdadero o falso?</string>
+    <string name="quiz_fill_blank">Rellena el hueco</string>
+    <string name="quiz_answer_label">Tu respuesta</string>
+    <string name="quiz_correct_answer_was">Respuesta correcta: %1$s</string>
+    <string name="correct">¡Correcto!</string>
+    <string name="oops">¡Vaya!</string>
+
+    <string name="results_title">¡Lección completa!</string>
+    <string name="results_score">Puntuación</string>
+    <string name="results_mastery">Dominio</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">Repasar puntos débiles</string>
+    <string name="back_home">Volver al inicio</string>
+
+    <string name="profile">Perfil</string>
+    <string name="profile_with_sparky">Con Sparky</string>
+    <string name="streak">Racha</string>
+    <string name="xp">XP</string>
+    <string name="hearts">Vidas</string>
+    <string name="refill_hearts">Rellenar vidas (gratis)</string>
+    <string name="open_settings">Ajustes</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_ui_language">Idioma de la app</string>
+    <string name="settings_ui_language_desc">Cambia el idioma de los botones, etiquetas y mensajes de Sparky en la app.</string>
+    <string name="settings_teaching_language">Idioma de enseñanza</string>
+    <string name="settings_teaching_language_desc">El idioma que Sparky usa para enseñarte y escribir exámenes. «Auto» detecta el idioma de lo que escribes.</string>
+    <string name="settings_teaching_auto">Auto-detección</string>
+    <string name="settings_sound">Efectos de sonido</string>
+    <string name="settings_sound_desc">Reproduce sonidos divertidos al estilo Duolingo: correcto, error, subida de nivel y más.</string>
+    <string name="settings_about">Acerca de</string>
+    <string name="settings_about_body">LearnSpark convierte cualquier cosa que escribas o fotografíes en una lección breve y un examen, con IA. Sonidos por Mixkit (licencia gratuita).</string>
+</resources>

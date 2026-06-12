@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Hi, I\'m Sparky!</string>
+    <string name="onboarding_subtitle">Tell me anything you want to learn. I\'ll teach it, step by step.</string>
+    <string name="name_hint">What should I call you?</string>
+    <string name="cta_continue">Continue</string>
+    <string name="cta_start">Let\'s go!</string>
+
+    <!-- Home -->
+    <string name="home_greeting_hi">Hi!</string>
+    <string name="home_greeting_named">Hi, %1$s!</string>
+    <string name="home_subtitle">Let\'s spark something new today.</string>
+    <string name="home_title">Your learning</string>
+    <string name="home_empty_title">Nothing here yet!</string>
+    <string name="home_empty_body">Tap “New topic” and tell me what to teach you. You can also send a photo of a page or diagram.</string>
+    <string name="new_topic">New topic</string>
+
+    <!-- Topic -->
+    <string name="topic_title">New topic</string>
+    <string name="topic_input_hint">e.g. Photosynthesis, French verbs, the page in my photo…</string>
+    <string name="topic_mascot_hint">Tell me what to teach you! You can also attach a photo of a page, diagram, or notes.</string>
+    <string name="attach_image">Attach photo</string>
+    <string name="remove_image">Remove</string>
+    <string name="generate">Generate lesson</string>
+    <string name="cancel">Cancel</string>
+    <string name="loading_plan">Sparky is planning your lesson…</string>
+    <string name="error_ai_unconfigured">AI is not configured. Add AI_API_KEY to local.properties.</string>
+
+    <!-- Path -->
+    <string name="path_continue">Continue learning</string>
+    <string name="path_start_quiz">Start quiz</string>
+    <string name="path_quiz_node">Quiz time!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <!-- Lesson -->
+    <string name="lesson_step_progress">Step %1$d of %2$d</string>
+    <string name="got_it">Got it!</string>
+    <string name="explain_diff">Explain differently</string>
+    <string name="rethinking">Sparky is rethinking…</string>
+    <string name="example_prefix">Example: %1$s</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Quiz</string>
+    <string name="quiz_loading">Sparky is writing your quiz…</string>
+    <string name="quiz_check">Check</string>
+    <string name="quiz_continue">Continue</string>
+    <string name="quiz_pick_one">Pick one</string>
+    <string name="quiz_true_false">True or false?</string>
+    <string name="quiz_fill_blank">Fill in the blank</string>
+    <string name="quiz_answer_label">Your answer</string>
+    <string name="quiz_correct_answer_was">Correct answer: %1$s</string>
+    <string name="correct">Correct!</string>
+    <string name="oops">Oops!</string>
+
+    <!-- Results -->
+    <string name="results_title">Lesson complete!</string>
+    <string name="results_score">Score</string>
+    <string name="results_mastery">Mastery</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">Review weak spots</string>
+    <string name="back_home">Back to home</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="profile_with_sparky">With Sparky</string>
+    <string name="streak">Streak</string>
+    <string name="xp">XP</string>
+    <string name="hearts">Hearts</string>
+    <string name="refill_hearts">Refill hearts (free)</string>
+    <string name="open_settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_ui_language">App language</string>
+    <string name="settings_ui_language_desc">Change the language of buttons, labels and Sparky\'s messages in the app UI.</string>
+    <string name="settings_teaching_language">Teaching language</string>
+    <string name="settings_teaching_language_desc">The language Sparky uses to teach you and write quizzes. “Auto” detects the language of what you type.</string>
+    <string name="settings_teaching_auto">Auto-detect</string>
+    <string name="settings_sound">Sound effects</string>
+    <string name="settings_sound_desc">Play playful Duolingo-style sounds for correct, wrong, level-up and more.</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_body">LearnSpark turns anything you type or photograph into a bite-sized lesson and quiz, powered by AI. Sounds courtesy of Mixkit (free license).</string>
+</resources>

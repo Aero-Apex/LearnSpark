@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <string name="onboarding_title">Ahoj, jsem Sparky!</string>
+    <string name="onboarding_subtitle">Řekni mi, co se chceš naučit. Naučím tě to krok za krokem.</string>
+    <string name="name_hint">Jak ti mám říkat?</string>
+    <string name="cta_continue">Pokračovat</string>
+    <string name="cta_start">Jdeme na to!</string>
+
+    <string name="home_greeting_hi">Ahoj!</string>
+    <string name="home_greeting_named">Ahoj, %1$s!</string>
+    <string name="home_subtitle">Pojďme se dnes naučit něco nového.</string>
+    <string name="home_title">Tvoje učení</string>
+    <string name="home_empty_title">Tady zatím nic není!</string>
+    <string name="home_empty_body">Klepni na „Nové téma“ a řekni mi, co tě mám naučit. Můžeš poslat i fotku stránky nebo schématu.</string>
+    <string name="new_topic">Nové téma</string>
+
+    <string name="topic_title">Nové téma</string>
+    <string name="topic_input_hint">např. Fotosyntéza, francouzská slovesa, stránka na mé fotce…</string>
+    <string name="topic_mascot_hint">Řekni, co tě mám naučit! Můžeš přiložit fotku stránky, schématu nebo poznámek.</string>
+    <string name="attach_image">Přidat fotku</string>
+    <string name="remove_image">Odebrat</string>
+    <string name="generate">Vytvořit lekci</string>
+    <string name="cancel">Zrušit</string>
+    <string name="loading_plan">Sparky připravuje tvou lekci…</string>
+    <string name="error_ai_unconfigured">AI není nakonfigurována. Přidej AI_API_KEY do local.properties.</string>
+
+    <string name="path_continue">Pokračovat v učení</string>
+    <string name="path_start_quiz">Spustit kvíz</string>
+    <string name="path_quiz_node">Čas na kvíz!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <string name="lesson_step_progress">Krok %1$d z %2$d</string>
+    <string name="got_it">Jasné!</string>
+    <string name="explain_diff">Vysvětli jinak</string>
+    <string name="rethinking">Sparky to promýšlí znovu…</string>
+    <string name="example_prefix">Příklad: %1$s</string>
+
+    <string name="quiz_title">Kvíz</string>
+    <string name="quiz_loading">Sparky vymýšlí tvůj kvíz…</string>
+    <string name="quiz_check">Zkontrolovat</string>
+    <string name="quiz_continue">Pokračovat</string>
+    <string name="quiz_pick_one">Vyber jednu</string>
+    <string name="quiz_true_false">Pravda nebo nepravda?</string>
+    <string name="quiz_fill_blank">Doplň chybějící slovo</string>
+    <string name="quiz_answer_label">Tvoje odpověď</string>
+    <string name="quiz_correct_answer_was">Správná odpověď: %1$s</string>
+    <string name="correct">Správně!</string>
+    <string name="oops">Jejda!</string>
+
+    <string name="results_title">Lekce hotová!</string>
+    <string name="results_score">Skóre</string>
+    <string name="results_mastery">Zvládnutí</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">Projít slabá místa</string>
+    <string name="back_home">Zpět domů</string>
+
+    <string name="profile">Profil</string>
+    <string name="profile_with_sparky">Se Sparkym</string>
+    <string name="streak">Série</string>
+    <string name="xp">XP</string>
+    <string name="hearts">Srdce</string>
+    <string name="refill_hearts">Doplnit srdce (zdarma)</string>
+    <string name="open_settings">Nastavení</string>
+
+    <string name="settings_title">Nastavení</string>
+    <string name="settings_ui_language">Jazyk aplikace</string>
+    <string name="settings_ui_language_desc">Změň jazyk tlačítek, popisků a Sparkyho zpráv v aplikaci.</string>
+    <string name="settings_teaching_language">Jazyk výuky</string>
+    <string name="settings_teaching_language_desc">Jazyk, kterým tě Sparky učí a píše kvízy. „Auto“ rozpozná jazyk podle toho, co napíšeš.</string>
+    <string name="settings_teaching_auto">Automaticky</string>
+    <string name="settings_sound">Zvukové efekty</string>
+    <string name="settings_sound_desc">Přehrávej veselé zvuky ve stylu Duolinga: správně, špatně, postup a další.</string>
+    <string name="settings_about">O aplikaci</string>
+    <string name="settings_about_body">LearnSpark mění jakýkoli text nebo fotku na krátkou lekci a kvíz pomocí AI. Zvuky: Mixkit (bezplatná licence).</string>
+</resources>

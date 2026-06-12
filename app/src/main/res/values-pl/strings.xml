@@ -1,0 +1,111 @@
+<resources>
+    <string name="app_name">LearnSpark</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Cześć, jestem Sparky!</string>
+    <string name="onboarding_subtitle">Powiedz mi, co chcesz się nauczyć. Nauczę Cię krok po kroku.</string>
+    <string name="name_hint">Jak mam do Ciebie zwracać się?</string>
+    <string name="cta_continue">Kontynuuj</string>
+    <string name="cta_start">Zaczynamy!</string>
+
+    <!-- Home -->
+    <string name="home_greeting_hi">Cześć!</string>
+    <string name="home_greeting_named">Cześć, %1$s!</string>
+    <string name="home_subtitle">Zapalmy dziś coś nowego.</string>
+    <string name="home_title">Twoja nauka</string>
+    <string name="home_empty_title">Tu nic nie ma!</string>
+    <string name="home_empty_body">Naciśnij „Nowy temat” i powiedz mi, co mam Cię nauczyć. Możesz też wysłać zdjęcie strony lub diagramu.</string>
+    <string name="new_topic">Nowy temat</string>
+
+    <!-- Topic -->
+    <string name="topic_title">Nowy temat</string>
+    <string name="topic_input_hint">np. Fotosynteza, czasowniki francuski, strona na moim zdjęciu…</string>
+    <string name="topic_mascot_hint">Powiedz mi, co mam Cię nauczyć! Możesz dołączyć zdjęcie strony, diagramu lub notatek.</string>
+    <string name="attach_image">Dołącz zdjęcie</string>
+    <string name="remove_image">Usuń</string>
+    <string name="generate">Wygeneruj lekcję</string>
+    <string name="cancel">Anuluj</string>
+    <string name="loading_plan">Sparky planuje Twoją lekcję…</string>
+    <string name="error_ai_unconfigured">AI nie jest skonfigurowane. Dodaj AI_API_KEY do local.properties.</string>
+
+    <!-- Path -->
+    <string name="path_continue">Kontynuuj naukę</string>
+    <string name="path_start_quiz">Rozpocznij quiz</string>
+    <string name="path_quiz_node">Czas na quiz!</string>
+    <string name="path_step_format">%1$d. %2$s</string>
+
+    <!-- Lesson -->
+    <string name="lesson_step_progress">Krok %1$d z %2$d</string>
+    <string name="got_it">Rozumiem!</string>
+    <string name="explain_diff">Wyjaśnij inaczej</string>
+    <string name="rethinking">Spryka przemyśla…</string>
+    <string name="example_prefix">Przykład: %1$s</string>
+
+    <!-- Quiz -->
+    <string name="quiz_title">Quiz</string>
+    <string name="quiz_loading">Sparky pisze Twój quiz…</string>
+    <string name="quiz_check">Sprawdź</string>
+    <string name="quiz_continue">Kontynuuj</string>
+    <string name="quiz_pick_one">Wybierz jeden</string>
+    <string name="quiz_true_false">Prawda czy fałsz?</string>
+    <string name="quiz_fill_blank">Uzupełnij lukę</string>
+    <string name="quiz_answer_label">Twoja odpowiedź</string>
+    <string name="quiz_correct_answer_was">Prawidłowa odpowiedź: %1$s</string>
+    <string name="correct">Poprawnie!</string>
+    <string name="oops">Ups!</string>
+
+    <!-- Results -->
+    <string name="results_title">Lekcja ukończona!</string>
+    <string name="results_score">Wynik</string>
+    <string name="results_mastery">Opanowanie</string>
+    <string name="results_xp">XP</string>
+    <string name="review_mistakes">Przejrzyj błędy</string>
+    <string name="back_home">Wróć do menu</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="profile_with_sparky">Z Sparky</string>
+    <string name="streak">Seria</string>
+    <string name="xp">XP</string>
+    <string name="coins">Monety</string>
+    <string name="sparkpass">SparkPass</string>
+    <string name="sparkpass_level">Poziom</string>
+    <string name="customize_sparky">Dostosuj Sparkiego</string>
+    <string name="open_settings">Ustawienia</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_ui_language">Język aplikacji</string>
+    <string name="settings_ui_language_desc">Zmień język przycisków, etykiet i wiadomości Sparkiego w interfejsie aplikacji.</string>
+    <string name="settings_teaching_language">Język nauczania</string>
+    <string name="settings_teaching_language_desc">Język, którego Sparky używa do nauczania i pisania quizów. „Auto” wykrywa język, w jakim piszesz.</string>
+    <string name="settings_teaching_auto">Auto-wykrywanie</string>
+    <string name="settings_sound">Efekty dźwiękowe</string>
+    <string name="settings_sound_desc">Odtwarzaj zabawe dźwięki w stylu Duolingo za poprawne, błędne odpowiedzi, awans i inne.</string>
+    <string name="settings_about">O aplikacji</string>
+    <string name="settings_about_body">LearnSpark zamienia wszystko, co wpisujesz lub fotografujesz, w małą lekcję i quiz, napędzane przez AI. Dźwięki z Mixkit (licencja darmowa).</string>
+
+    <!-- Customization -->
+    <string name="customize_title">Dostosuj Sparkiego</string>
+    <string name="customize_outfits">Strój</string>
+    <string name="customize_accessories">Akcesoria</string>
+    <string name="customize_owned">Posiadane</string>
+    <string name="customize_buy">Kup za %1$d monet</string>
+    <string name="customize_equip": "Załóż"
+    <string name="customize_equipped": "Założone"
+    <string name="customize_not_enough_coins": "Za mało monet!"
+    <string name="customize_category_outfit": "Strój"
+    <string name="customize_category_accessory": "Akcesorium"
+
+    <!-- SparkPass -->
+    <string name="sparkpass_title">SparkPass</string>
+    <string name="sparkpass_season">Sezon %1$d</string>
+    <string name="sparkpass_progress">Postęp: %1$d / 50</string>
+    <string name="sparkpass_rewards": "Nagrody"
+    <string name="sparkpass_claim": "Odbierz"
+    <string name="sparkpass_claimed": "Odebrane"
+    <string name="sparkpass_locked": "Zablokowane"
+    <string name="sparkpass_buy_level": "Kup poziom za %1$d XP"
+    <string name="sparkpass_max_level": "Maksymalny poziom osiągnięty!"
+    <string name="sparkpass_resets_in": "Reset za %1$s"
+</resources>

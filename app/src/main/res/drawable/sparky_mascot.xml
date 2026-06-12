@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <!-- Sparky, the curious fox mascot for LearnSpark. Original artwork. -->
+    <!-- Body shadow -->
+    <path android:fillColor="#22000000"
+        android:pathData="M40,210 C40,200 90,195 120,195 C150,195 200,200 200,210 C200,220 150,225 120,225 C90,225 40,220 40,210 Z"/>
+    <!-- Tail -->
+    <path android:fillColor="#FFFF8A4C"
+        android:pathData="M170,160 C200,150 215,120 200,90 C210,120 200,160 175,175 Z"/>
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M195,108 C205,118 200,150 180,165 C195,150 198,128 195,108 Z"/>
+    <!-- Body -->
+    <path android:fillColor="#FFFF7A33"
+        android:pathData="M70,140 C70,110 90,90 120,90 C150,90 170,110 170,140 C170,180 150,200 120,200 C90,200 70,180 70,140 Z"/>
+    <!-- Belly -->
+    <path android:fillColor="#FFFFF1DC"
+        android:pathData="M95,150 C95,135 105,125 120,125 C135,125 145,135 145,150 C145,180 135,195 120,195 C105,195 95,180 95,150 Z"/>
+    <!-- Head -->
+    <path android:fillColor="#FFFF7A33"
+        android:pathData="M60,80 C60,50 85,30 120,30 C155,30 180,50 180,80 C180,110 155,128 120,128 C85,128 60,110 60,80 Z"/>
+    <!-- Left ear -->
+    <path android:fillColor="#FFFF7A33"
+        android:pathData="M68,40 L55,8 L92,30 Z"/>
+    <path android:fillColor="#FF2B2B2B"
+        android:pathData="M72,34 L62,16 L86,30 Z"/>
+    <!-- Right ear -->
+    <path android:fillColor="#FFFF7A33"
+        android:pathData="M172,40 L185,8 L148,30 Z"/>
+    <path android:fillColor="#FF2B2B2B"
+        android:pathData="M168,34 L178,16 L154,30 Z"/>
+    <!-- Face mask -->
+    <path android:fillColor="#FFFFF1DC"
+        android:pathData="M120,55 C150,55 170,75 170,95 C170,115 150,125 120,125 C90,125 70,115 70,95 C70,75 90,55 120,55 Z"/>
+    <!-- Eyes whites -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M95,85 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M145,85 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0"/>
+    <!-- Pupils -->
+    <path android:fillColor="#FF222222"
+        android:pathData="M98,88 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+    <path android:fillColor="#FF222222"
+        android:pathData="M148,88 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0"/>
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M100,86 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M150,86 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+    <!-- Nose -->
+    <path android:fillColor="#FF222222"
+        android:pathData="M120,108 m-6,0 a6,5 0 1,0 12,0 a6,5 0 1,0 -12,0"/>
+    <!-- Mouth -->
+    <path android:strokeColor="#FF222222"
+        android:strokeWidth="3"
+        android:pathData="M120,113 L120,118 M120,118 C115,124 108,124 105,120 M120,118 C125,124 132,124 135,120"/>
+    <!-- Cheek blush -->
+    <path android:fillColor="#33FF4B4B"
+        android:pathData="M82,108 m-6,0 a6,4 0 1,0 12,0 a6,4 0 1,0 -12,0"/>
+    <path android:fillColor="#33FF4B4B"
+        android:pathData="M158,108 m-6,0 a6,4 0 1,0 12,0 a6,4 0 1,0 -12,0"/>
+    <!-- Spark in hand -->
+    <path android:fillColor="#FFFFC800"
+        android:pathData="M178,150 L186,166 L204,168 L190,180 L194,198 L178,189 L162,198 L166,180 L152,168 L170,166 Z"/>
+</vector>
